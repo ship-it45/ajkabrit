@@ -1,0 +1,15 @@
+{
+  "name": "my-express-app",
+  "version": "1.0.0",
+  "description": "HI",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
